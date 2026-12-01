@@ -1,6 +1,6 @@
 # Prop-firm summer internships — quant / trading / structuring
 
-_Last updated: 2026-11-30 18:43 UTC_
+_Last updated: 2026-12-01 01:31 UTC_
 
 **27 matching open role(s)** across tracked firms.
 
@@ -85,6 +85,7 @@ AmsterdamTrading](https://www.block-tech.io/jobs/quantitative-researcher-interns
 - **Priogen Energy**: HTTP 404 for https://priogen.com/careers
 - **Quantlab**: HTTP 403 for https://www.quantlab.com/careers
 - **Renaissance**: HTTP 403 for https://www.renaissance.com/careers
+- **Saccade Capital**: Request failed for https://www.saccadecapital.com: The read operation timed out
 - **Savius**: Request failed for https://savius.com: Remote end closed connection without response
 - **Sovereign Blue Capital**: HTTP 404 for https://sovereignbluecapital.com/careers
 - **TradeLink**: HTTP 404 for https://tradelinkllc.com/careers

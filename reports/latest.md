@@ -1,8 +1,8 @@
 # Prop-firm summer internships — quant / trading / structuring
 
-_Last updated: 2026-12-08 05:56 UTC_
+_Last updated: 2026-12-08 17:54 UTC_
 
-**26 matching open role(s)** across tracked firms.
+**28 matching open role(s)** across tracked firms.
 
 ## BlockTech
 - [AI Quantitative Researcher | Internship | '27AmsterdamTrading](https://www.block-tech.io/jobs/ai-quantitative-researcher-internship-27-amsterdam)  _(quant)_
@@ -32,6 +32,7 @@ AmsterdamTrading](https://www.block-tech.io/jobs/quantitative-researcher-interns
 - [DeFi Quant Research Intern (Digital Assets Market Making) - Brussels](https://jobs.ashbyhq.com/Keyrock/c29f8615-0846-4a81-83eb-56dc46522dd1) — London  _(quant, trading)_
 - [DeFi Quant Trader Intern (Credit) - Brussels](https://jobs.ashbyhq.com/Keyrock/6b46ce15-7e6b-4213-9eb4-41cc64577e24) — Brussels  _(quant, trading)_
 - [DeFi Quant Trader Intern (Credit) - London](https://jobs.ashbyhq.com/Keyrock/959a9226-816b-4894-80e6-feaa79018d03) — London  _(quant, trading)_
+- [DeFi Quant Trader Intern (Digital Assets Market Making) - Brussels](https://jobs.ashbyhq.com/Keyrock/5dc81385-337e-471a-9269-baa9fc08005d) — London  _(quant, trading)_
 - [Innovation Quant Developer Intern (DeFi/Corporate Development) - Brussels](https://jobs.ashbyhq.com/Keyrock/d2d0a311-b102-4fda-b537-1a8e926b55c7) — Brussels  _(quant, trading)_
 - [Innovation Quant Developer Intern (DeFi/Corporate Development) - London](https://jobs.ashbyhq.com/Keyrock/99a38fdd-4250-42b9-a92b-5c0f48d563fd) — London  _(quant, trading)_
 - [Quantitative Analyst Intern (Digital Assets Market Making - HFT) - Brussels](https://jobs.ashbyhq.com/Keyrock/2665c2ed-9131-46d9-9a05-564e7a719d33) — Brussels  _(quant, trading)_
@@ -52,6 +53,7 @@ AmsterdamTrading](https://www.block-tech.io/jobs/quantitative-researcher-interns
 
 ## Wincent
 - [InternshipsQuantitative Research Internship - Quant Research/Trading - starting Summer 2027Full time · On site · Bratislava](https://www.wincent.com/careers/quantitative-research-internship-quant-research-trading-starting-summer-2027/)  _(quant, trading)_
+- [InternshipsQuantitative Research Internship - Quant Research/Trading - starting Summer 2027Full time · On site · Bratislava](https://www.wincent.com/careers/quantitative-research-internship-quant-research-trading-starting-summer-2027-2/)  _(quant, trading)_
 
 ## XY Capital
 - [2027 Summer internship Quant Research and Trading London](https://www.xycapitalgroup.com/careers/2027-summer-internship-quant-research-and-trading-london/)  _(quant, trading)_

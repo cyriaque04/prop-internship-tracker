@@ -1,11 +1,13 @@
 # Prop-firm summer internships — quant / trading / structuring
 
-_Last updated: 2026-12-09 03:04 UTC_
+_Last updated: 2026-12-09 20:15 UTC_
 
-**28 matching open role(s)** across tracked firms.
+**26 matching open role(s)** across tracked firms.
 
 ## BlockTech
-- [AI Quantitative Researcher | Internship | '27AmsterdamTrading](https://www.block-tech.io/jobs/ai-quantitative-researcher-internship-27-amsterdam)  _(quant)_
+- [AI Quantitative Researcher | Internship | '27Fulltime
+
+AmsterdamTrading](https://www.block-tech.io/jobs/ai-quantitative-researcher-internship-27-amsterdam)  _(quant)_
 - [Quantitative Researcher | Internship | Summer '27Fulltime
 
 AmsterdamTrading](https://www.block-tech.io/jobs/quantitative-researcher-internship-summer-27-amsterdam)  _(quant)_
@@ -46,14 +48,12 @@ AmsterdamTrading](https://www.block-tech.io/jobs/quantitative-researcher-interns
 
 ## Tower Research Capital
 - [Quantitative Developer Intern](https://www.tower-research.com/open-positions/?gh_jid=7011493) — Paris  _(quant)_
-- [Quantitative Research Internship - 6 Months, Central Execution Research](https://www.tower-research.com/open-positions/?gh_jid=8113986) — London  _(quant)_
 
 ## VIRTU Financial
 - [2027 Internship - Quantitative Researcher (Master or PhD)](https://job-boards.greenhouse.io/virtu/jobs/8631180002) — Dublin, Ireland  _(quant)_
 
 ## Wincent
-- [InternshipsQuantitative Research Internship - Quant Research/Trading - starting Summer 2027Full time · On site · Bratislava](https://www.wincent.com/careers/quantitative-research-internship-quant-research-trading-starting-summer-2027/)  _(quant, trading)_
-- [InternshipsQuantitative Research Internship - Quant Research/Trading - starting Summer 2027Full time · On site · Bratislava](https://www.wincent.com/careers/quantitative-research-internship-quant-research-trading-starting-summer-2027-2/)  _(quant, trading)_
+- [InternshipsQuantitative Research Internship - Quant Research/Trading - Starting Summer 2027Full time · On site · Bratislava](https://www.wincent.com/careers/quantitative-research-internship-quant-research-trading-starting-summer-2027/)  _(quant, trading)_
 
 ## XY Capital
 - [2027 Summer internship Quant Research and Trading London](https://www.xycapitalgroup.com/careers/2027-summer-internship-quant-research-and-trading-london/)  _(quant, trading)_
@@ -83,8 +83,8 @@ AmsterdamTrading](https://www.block-tech.io/jobs/quantitative-researcher-interns
 - **Open Futures Group**: HTTP 403 for https://www.open-futures.com/careers
 - **Optica**: HTTP 404 for https://www.optica.com/careers
 - **OSF Management**: HTTP 404 for https://www.osfmanagement.com/careers
+- **Premonition**: Request failed for https://www.premonition.com: The read operation timed out
 - **Priogen Energy**: HTTP 404 for https://priogen.com/careers
-- **QCP Capital**: Request failed for https://www.qcpcapital.com/careers: The read operation timed out
 - **Quantlab**: HTTP 403 for https://www.quantlab.com/careers
 - **Renaissance**: HTTP 403 for https://www.renaissance.com/careers
 - **Savius**: Request failed for https://savius.com: Remote end closed connection without response

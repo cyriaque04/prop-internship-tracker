@@ -1,8 +1,8 @@
 # Prop-firm summer internships — quant / trading / structuring
 
-_Last updated: 2026-12-11 08:46 UTC_
+_Last updated: 2026-12-11 23:03 UTC_
 
-**26 matching open role(s)** across tracked firms.
+**25 matching open role(s)** across tracked firms.
 
 ## BlockTech
 - [AI Quantitative Researcher | Internship | '27Fulltime
@@ -49,9 +49,6 @@ AmsterdamTrading](https://www.block-tech.io/jobs/quantitative-researcher-interns
 ## Tower Research Capital
 - [Quantitative Developer Intern](https://www.tower-research.com/open-positions/?gh_jid=7011493) — Paris  _(quant)_
 
-## VIRTU Financial
-- [2027 Internship - Quantitative Researcher (Master or PhD)](https://job-boards.greenhouse.io/virtu/jobs/8631180002) — Dublin, Ireland  _(quant)_
-
 ## Wincent
 - [InternshipsQuantitative Research Internship - Quant Research/Trading - Starting Summer 2027Full time · On site · Bratislava](https://www.wincent.com/careers/quantitative-research-internship-quant-research-trading-starting-summer-2027/)  _(quant, trading)_
 
@@ -65,12 +62,14 @@ AmsterdamTrading](https://www.block-tech.io/jobs/quantitative-researcher-interns
 ## ⚠️ Firms that could not be checked this run
 - **Accent Group**: HTTP 404 for https://www.accentgroupe.com/career
 - **Armada Technologies**: HTTP 403 for https://www.armadatechnologies.com/careers
-- **DNB Carnegie**: HTTP 403 for https://www.dnbcarnegie.com/career
+- **Bastion Trading**: HTTP 403 for https://www.bastiontrading.com/careers
+- **Capstone Trading Inc.**: Request failed for https://www.capstone.com/careers: Remote end closed connection without response
+- **Deep Blue Capital**: Request failed for https://deepbluecap.com/vacancies: Remote end closed connection without response
 - **DSV Fund**: HTTP 403 for https://www.dsvfund.com
 - **Final**: Request failed for https://www.final.com/careers: The read operation timed out
 - **Gunvor Group**: HTTP 429 for https://gunvor.wd3.myworkdayjobs.com/wday/cxs/gunvor/Gunvor_Careers/jobs
 - **Kronos Research**: HTTP 404 for https://boards-api.greenhouse.io/v1/boards/kronosresearch/jobs?content=false
-- **Mercuria**: HTTP 503 for https://www.mercuria.com/careers
+- **Matrix Executions**: HTTP 502 for https://www.matrixexecutions.com/careers
 - **Mercuria Energy America**: HTTP 403 for https://www.mercuriaenergy.com/careers
 - **Mercuria Energy Group**: HTTP 403 for https://www.mercuriaenergy.com/careers
 - **Midpoint Markets**: HTTP 404 for https://boards-api.greenhouse.io/v1/boards/midpointmarkets/jobs?content=false
@@ -78,15 +77,17 @@ AmsterdamTrading](https://www.block-tech.io/jobs/quantitative-researcher-interns
 - **Nebula Research**: Request failed for https://www.nebularesearch.com: Remote end closed connection without response
 - **Old Growth Harbor LLC**: HTTP 403 for https://www.oldgrowthharbor.com/careers
 - **Old Mission Capital**: HTTP 404 for https://boards-api.greenhouse.io/v1/boards/oldmissioncapital/jobs?content=false
+- **Open Futures Group**: HTTP 403 for https://www.open-futures.com/careers
 - **Optica**: HTTP 404 for https://www.optica.com/careers
 - **OSF Management**: HTTP 404 for https://www.osfmanagement.com/careers
 - **Priogen Energy**: HTTP 404 for https://priogen.com/careers
-- **Quant Matter**: HTTP 526 for https://www.quantmatter.com/careers
 - **Quantlab**: HTTP 403 for https://www.quantlab.com/careers
 - **Renaissance**: HTTP 403 for https://www.renaissance.com/careers
+- **Savius**: Request failed for https://savius.com: Remote end closed connection without response
 - **Sovereign Blue Capital**: HTTP 404 for https://sovereignbluecapital.com/careers
 - **TradeLink**: HTTP 404 for https://tradelinkllc.com/careers
 - **Trafigura**: HTTP 429 for https://trafigura.wd3.myworkdayjobs.com/wday/cxs/trafigura/TrafiguraCareerSite/jobs
 - **UTR8 Group**: HTTP 403 for https://www.utr8.com/careers
+- **Valkyrie Trading**: Request failed for https://www.valkyrietrading.com/careers: Remote end closed connection without response
 - **Waterfront International Ltd**: HTTP 403 for https://www.waterfront.io
 - **Z.R.T.X.**: HTTP 404 for https://www.accentgroupe.com/career

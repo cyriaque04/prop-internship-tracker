@@ -1,6 +1,6 @@
 # Prop-firm summer internships — quant / trading / structuring
 
-_Last updated: 2026-12-18 17:34 UTC_
+_Last updated: 2026-12-18 21:27 UTC_
 
 **23 matching open role(s)** across tracked firms.
 
@@ -53,7 +53,7 @@ AmsterdamTrading](https://www.block-tech.io/jobs/quantitative-researcher-interns
 
 ## Xantium
 - [Quantitative Developer Intern](https://job-boards.greenhouse.io/xantium/jobs/4360768009) — London  _(quant)_
-- [Quantitative Researcher Intern](https://job-boards.greenhouse.io/xantium/jobs/4371217009) — London, England, New York, New York  _(quant)_
+- [Quantitative Researcher Intern](https://job-boards.greenhouse.io/xantium/jobs/4371217009) — London, England  _(quant)_
 
 ## ⚠️ Firms that could not be checked this run
 - **Accent Group**: HTTP 404 for https://www.accentgroupe.com/career

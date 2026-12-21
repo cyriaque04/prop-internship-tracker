@@ -1,8 +1,8 @@
 # Prop-firm summer internships — quant / trading / structuring
 
-_Last updated: 2026-12-21 14:36 UTC_
+_Last updated: 2026-12-21 20:59 UTC_
 
-**23 matching open role(s)** across tracked firms.
+**22 matching open role(s)** across tracked firms.
 
 ## BlockTech
 - [AI Quantitative Researcher | Internship | '27Fulltime
@@ -17,9 +17,6 @@ AmsterdamTrading](https://www.block-tech.io/jobs/quantitative-researcher-interns
 
 ## Da Vinci Trading
 - [Quant Trading Intern](https://job-boards.eu.greenhouse.io/davinciderivatives/jobs/4196845101) — Amsterdam, North Holland, Netherlands  _(quant, trading)_
-
-## Flow Traders
-- [Summer Trading Internship](https://job-boards.greenhouse.io/flowtraders/jobs/8260920) — Amsterdam  _(trading)_
 
 ## GSA Capital
 - [Quantitative Researcher - Intern](https://job-boards.greenhouse.io/gsacapital/jobs/8570661002) — London, New York  _(quant)_
@@ -81,7 +78,7 @@ AmsterdamTrading](https://www.block-tech.io/jobs/quantitative-researcher-interns
 - **Renaissance**: HTTP 403 for https://www.renaissance.com/careers
 - **Savius**: Request failed for https://savius.com: Remote end closed connection without response
 - **Sovereign Blue Capital**: HTTP 404 for https://sovereignbluecapital.com/careers
-- **Stronghold Capital Management**: URL error for https://www.stronghold.com/careers: [Errno -2] Name or service not known
+- **Stronghold Capital Management**: URL error for https://www.stronghold.com/careers: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)
 - **T3 Trading Group**: HTTP 404 for https://t3trading.com/join
 - **TradeLink**: HTTP 404 for https://tradelinkllc.com/careers
 - **Trafigura**: HTTP 429 for https://trafigura.wd3.myworkdayjobs.com/wday/cxs/trafigura/TrafiguraCareerSite/jobs

@@ -1,6 +1,6 @@
 # Prop-firm summer internships — quant / trading / structuring
 
-_Last updated: 2026-12-21 20:59 UTC_
+_Last updated: 2026-12-21 23:56 UTC_
 
 **22 matching open role(s)** across tracked firms.
 
@@ -78,7 +78,7 @@ AmsterdamTrading](https://www.block-tech.io/jobs/quantitative-researcher-interns
 - **Renaissance**: HTTP 403 for https://www.renaissance.com/careers
 - **Savius**: Request failed for https://savius.com: Remote end closed connection without response
 - **Sovereign Blue Capital**: HTTP 404 for https://sovereignbluecapital.com/careers
-- **Stronghold Capital Management**: URL error for https://www.stronghold.com/careers: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)
+- **Stronghold Capital Management**: URL error for https://www.stronghold.com/careers: [Errno -2] Name or service not known
 - **T3 Trading Group**: HTTP 404 for https://t3trading.com/join
 - **TradeLink**: HTTP 404 for https://tradelinkllc.com/careers
 - **Trafigura**: HTTP 429 for https://trafigura.wd3.myworkdayjobs.com/wday/cxs/trafigura/TrafiguraCareerSite/jobs

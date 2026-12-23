@@ -1,6 +1,6 @@
 # Prop-firm summer internships — quant / trading / structuring
 
-_Last updated: 2026-12-22 22:40 UTC_
+_Last updated: 2026-12-23 13:21 UTC_
 
 **22 matching open role(s)** across tracked firms.
 
@@ -55,6 +55,7 @@ AmsterdamTrading](https://www.block-tech.io/jobs/quantitative-researcher-interns
 ## ⚠️ Firms that could not be checked this run
 - **Accent Group**: HTTP 404 for https://www.accentgroupe.com/career
 - **Armada Technologies**: HTTP 403 for https://www.armadatechnologies.com/careers
+- **Arrowstreet Capital**: Request failed for https://www.arrowstreetcapital.com/join-us: Remote end closed connection without response
 - **Bastion Trading**: HTTP 403 for https://www.bastiontrading.com/careers
 - **Capstone Trading Inc.**: Request failed for https://www.capstone.com/careers: Remote end closed connection without response
 - **Deep Blue Capital**: Request failed for https://deepbluecap.com/vacancies: Remote end closed connection without response
@@ -82,6 +83,7 @@ AmsterdamTrading](https://www.block-tech.io/jobs/quantitative-researcher-interns
 - **T3 Trading Group**: HTTP 404 for https://t3trading.com/join
 - **TradeLink**: HTTP 404 for https://tradelinkllc.com/careers
 - **Trafigura**: HTTP 429 for https://trafigura.wd3.myworkdayjobs.com/wday/cxs/trafigura/TrafiguraCareerSite/jobs
+- **Trafigura (Trafigura Commodities Sàrl)**: HTTP 403 for https://www.trafigura.com/careers
 - **UTR8 Group**: HTTP 403 for https://www.utr8.com/careers
 - **Valkyrie Trading**: Request failed for https://www.valkyrietrading.com/careers: Remote end closed connection without response
 - **Waterfront International Ltd**: HTTP 403 for https://www.waterfront.io

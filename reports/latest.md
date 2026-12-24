@@ -1,6 +1,6 @@
 # Prop-firm summer internships — quant / trading / structuring
 
-_Last updated: 2026-12-24 13:31 UTC_
+_Last updated: 2026-12-24 18:31 UTC_
 
 **22 matching open role(s)** across tracked firms.
 
@@ -59,7 +59,7 @@ AmsterdamTrading](https://www.block-tech.io/jobs/quantitative-researcher-interns
 - **Capstone Trading Inc.**: Request failed for https://www.capstone.com/careers: Remote end closed connection without response
 - **Deep Blue Capital**: Request failed for https://deepbluecap.com/vacancies: Remote end closed connection without response
 - **DSV Fund**: HTTP 403 for https://www.dsvfund.com
-- **Final**: Request failed for https://www.final.com/careers: The read operation timed out
+- **Final**: HTTP 523 for https://www.final.com/careers
 - **Gunvor Group**: HTTP 429 for https://gunvor.wd3.myworkdayjobs.com/wday/cxs/gunvor/Gunvor_Careers/jobs
 - **Kronos Research**: HTTP 404 for https://boards-api.greenhouse.io/v1/boards/kronosresearch/jobs?content=false
 - **Matrix Executions**: HTTP 502 for https://www.matrixexecutions.com/careers

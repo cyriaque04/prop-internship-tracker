@@ -1,6 +1,6 @@
 # Prop-firm summer internships — quant / trading / structuring
 
-_Last updated: 2026-12-28 15:53 UTC_
+_Last updated: 2026-12-28 22:12 UTC_
 
 **22 matching open role(s)** across tracked firms.
 
@@ -85,4 +85,5 @@ AmsterdamTrading](https://www.block-tech.io/jobs/quantitative-researcher-interns
 - **UTR8 Group**: HTTP 403 for https://www.utr8.com/careers
 - **Valkyrie Trading**: Request failed for https://www.valkyrietrading.com/careers: Remote end closed connection without response
 - **Waterfront International Ltd**: HTTP 403 for https://www.waterfront.io
+- **WEBB Traders**: HTTP 504 for https://www.webbtraders.com/careers
 - **Z.R.T.X.**: HTTP 404 for https://www.accentgroupe.com/career

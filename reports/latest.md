@@ -1,6 +1,6 @@
 # Prop-firm summer internships — quant / trading / structuring
 
-_Last updated: 2026-12-29 22:59 UTC_
+_Last updated: 2026-12-30 13:52 UTC_
 
 **22 matching open role(s)** across tracked firms.
 
@@ -54,6 +54,7 @@ AmsterdamTrading](https://www.block-tech.io/jobs/quantitative-researcher-interns
 
 ## ⚠️ Firms that could not be checked this run
 - **Accent Group**: HTTP 404 for https://www.accentgroupe.com/career
+- **All Options**: URL error for https://www.alloptions.nl/careers: timed out
 - **Armada Technologies**: HTTP 403 for https://www.armadatechnologies.com/careers
 - **Bastion Trading**: HTTP 403 for https://www.bastiontrading.com/careers
 - **Capstone Trading Inc.**: Request failed for https://www.capstone.com/careers: Remote end closed connection without response
@@ -80,7 +81,6 @@ AmsterdamTrading](https://www.block-tech.io/jobs/quantitative-researcher-interns
 - **Sovereign Blue Capital**: HTTP 404 for https://sovereignbluecapital.com/careers
 - **Stronghold Capital Management**: URL error for https://www.stronghold.com/careers: [Errno -2] Name or service not known
 - **T3 Trading Group**: HTTP 404 for https://t3trading.com/join
-- **TradeLink**: HTTP 404 for https://tradelinkllc.com/careers
 - **Trafigura**: HTTP 429 for https://trafigura.wd3.myworkdayjobs.com/wday/cxs/trafigura/TrafiguraCareerSite/jobs
 - **UTR8 Group**: HTTP 403 for https://www.utr8.com/careers
 - **Valkyrie Trading**: Request failed for https://www.valkyrietrading.com/careers: Remote end closed connection without response

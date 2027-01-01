@@ -1,6 +1,6 @@
 # Prop-firm summer internships — quant / trading / structuring
 
-_Last updated: 2027-01-01 14:44 UTC_
+_Last updated: 2027-01-01 19:38 UTC_
 
 **22 matching open role(s)** across tracked firms.
 
